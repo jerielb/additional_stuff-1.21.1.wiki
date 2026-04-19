@@ -52,3 +52,24 @@ Modified Stonecutter Recipes:
 
 - String (all wool colors)
 <img width="316" height="136" alt="string_from_white_wool_stonecutting" src="https://github.com/user-attachments/assets/abffa115-bfab-4969-853f-79a09068258e" />
+
+
+***
+
+New Blocks:
+- Block of Charcoal
+- Black Slime Block
+- Blue Slime Block
+- Brown Slime Block
+- Cyan Slime Block
+- Gray Slime Block
+- Green Slime Block
+- Light Blue Slime Block
+- Light Gray Slime Block
+- Magenta Slime Block
+- Orange Slime Block
+- Pink Slime Block
+- Purple Slime Block
+- Red Slime Block
+- White Slime Block
+- Yellow Slime Block
